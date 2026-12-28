@@ -1,0 +1,36 @@
+
+name: Update GitHub Contributor Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Contributor Stats
+        uses: HwangTaehyun/github-contributor-stats/action@main
+        env:
+          GITHUB_PERSONAL_ACCESS_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
+        with:
+          username: MaulikBhalani
+          output-file: profile/top-contributed-repos.svg
+          combine-all-yearly-contributions: 'true'
+          hide-contributor-rank: 'true'
+          order-by: contributions
+          limit: 5
+          theme: tokyonight
+          rate-limit-delay-ms: '100'
+
+      - name: Commit and push generated SVG
+        uses: actions4git/add-commit-push@v1
+        continue-on-error: true
