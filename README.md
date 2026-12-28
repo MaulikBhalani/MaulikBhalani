@@ -1,7 +1,3 @@
-<p align="center">
-<img alt="Coding GIF" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="400" />
-</p>
-
 # 👨‍💻 About Me:
 - 🔭 **Currently working on:** Full Stack Web Development and building scalable applications.
 - 🚀 **Building:** [**LocolDeal**](https://locoldeal.com) – A platform helping businesses across the US and Canada advertise for free while helping customers discover local businesses.
@@ -10,6 +6,14 @@
 - 📚 **Always exploring:** System Design, Software Architecture, Blockchain, and emerging technologies.
 - 💬 **Ask me about:** React, Angular, Node.js, NestJS, TypeScript, JavaScript, and MongoDB.
 - ⚡ **Fun fact:** I love turning real-world problems into tech projects and exploring how things work under the hood!
+
+<p align="center">
+  <img
+    alt="Coding GIF"
+    src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"
+    width="350"
+  />
+</p>
 
 ## 🌐 Socials:
 <div align="center">
@@ -54,6 +58,11 @@
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+### 🔝 Top Contributed Repo
+<p align="center">
+<img src="./profile/top-contributed-repos.svg" alt="Top Contributed Repositories" />
+</p>
 
 ---
 [![](https://komarev.com/ghpvc/?username=MaulikBhalani&icon=0&color=0)](https://visitcount.itsvg.in)
