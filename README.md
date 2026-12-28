@@ -55,11 +55,6 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-### 🔝 Top Contributed Repo
-<p align="center">
-<img src="./profile/top-contributed-repos.svg" alt="Top Contributed Repositories" />
-</p>
-
 ---
 [![](https://komarev.com/ghpvc/?username=MaulikBhalani&icon=0&color=0)](https://visitcount.itsvg.in)
 
