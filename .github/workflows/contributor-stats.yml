@@ -17,6 +17,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Create profile directory
+        run: mkdir -p profile
+
       - name: Generate Contributor Stats
         uses: HwangTaehyun/github-contributor-stats/action@main
         env:
@@ -29,7 +32,6 @@ jobs:
           order-by: contributions
           limit: 5
           theme: tokyonight
-          rate-limit-delay-ms: '100'
 
       - name: Commit and push generated SVG
         uses: actions4git/add-commit-push@v1
