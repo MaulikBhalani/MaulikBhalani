@@ -42,7 +42,7 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats-eight-red-t7b8eck7ly.vercel.app/api?username=MaulikBhalani&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true&show=prs_merged,reviews&hide=issues" alt="GitHub Stats" />
 </p>
 
@@ -52,6 +52,18 @@
 
 <p align="center">
   <img src="https://github-readme-stats-eight-red-t7b8eck7ly.vercel.app/api/top-langs/?username=MaulikBhalani&theme=tokyonight&count_private=true" alt="Top Languages" />
+</p> -->
+
+<p align="center">
+<img src="https://github-readme-stats-bvmoyk9v1-mauliks-projects-d5cd0d90.vercel.app/api?username=MaulikBhalani&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true&show=prs_merged,reviews&hide=issues&v=2" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=MaulikBhalani&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats-bvmoyk9v1-mauliks-projects-d5cd0d90.vercel.app/api/top-langs/?username=MaulikBhalani&theme=tokyonight&count_private=true&v=2" alt="Top Languages" />
 </p>
 
 ## 🏆 GitHub Trophies
